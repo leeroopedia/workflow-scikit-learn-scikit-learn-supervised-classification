@@ -1,0 +1,26 @@
+# Default configuration for the Supervised Classification workflow.
+
+dataset:
+  # Built-in dataset: iris, digits, wine
+  name: iris
+  # Set to true to use synthetic data instead
+  synthetic: false
+  # Synthetic dataset parameters (only used when synthetic: true)
+  n_samples: 1000
+  n_features: 20
+  n_informative: 10
+  n_classes: 2
+
+split:
+  test_size: 0.2
+  stratify: true
+  random_state: 42
+
+classifier:
+  # Available: logistic_regression, random_forest, gradient_boosting, svc, knn, decision_tree
+  name: logistic_regression
+  params:
+    max_iter: 200
+
+logging:
+  level: INFO
